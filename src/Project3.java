@@ -154,7 +154,7 @@ public class Project3 {
                         for(int l = 0; l < k-2; l++){
                             if(!(mergeSet = l1.get(l).equals(l2.get(l)))) break;
                         }
-                        if(mergeSet){
+                        if(mergeSet){ 
                             ArrayList<Item> l3 = new ArrayList<>(l1);
                             for(Item item : l2){
                                 if(!l3.contains(item)) l3.add(item);
